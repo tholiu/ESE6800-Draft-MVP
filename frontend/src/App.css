@@ -1,0 +1,289 @@
+/* ===== Layout ===== */
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: #0f1117;
+}
+
+/* ===== Header ===== */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  height: 56px;
+  background: #161822;
+  border-bottom: 1px solid #2a2d3a;
+  flex-shrink: 0;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo-icon {
+  font-size: 20px;
+}
+
+.logo-text {
+  font-size: 16px;
+  font-weight: 700;
+  color: #f0f0f0;
+  letter-spacing: -0.3px;
+}
+
+.header-divider {
+  color: #3a3d4a;
+  font-weight: 300;
+}
+
+.header-subtitle {
+  color: #8b8fa3;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* ===== Buttons ===== */
+.btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.btn-export {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+}
+
+.btn-export:hover:not(:disabled) {
+  background: linear-gradient(135deg, #7c7ff7, #9d74f7);
+  transform: translateY(-1px);
+}
+
+.btn-upload {
+  width: 100%;
+  padding: 10px;
+  background: #252838;
+  color: #c8cce0;
+  border: 1px dashed #3a3d5a;
+  border-radius: 8px;
+}
+
+.btn-upload:hover {
+  background: #2e3148;
+  border-color: #6366f1;
+  color: white;
+}
+
+.btn-delete {
+  width: 100%;
+  background: rgba(239, 68, 68, 0.15);
+  color: #ef4444;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+.btn-delete:hover {
+  background: rgba(239, 68, 68, 0.25);
+}
+
+/* ===== Main Layout ===== */
+.main-layout {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+/* ===== Sidebar ===== */
+.sidebar {
+  width: 240px;
+  background: #161822;
+  border-right: 1px solid #2a2d3a;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  overflow-y: auto;
+  flex-shrink: 0;
+}
+
+.sidebar-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sidebar-title {
+  font-size: 10px;
+  font-weight: 700;
+  color: #6b7089;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.upload-status {
+  font-size: 11px;
+  color: #22c55e;
+  padding: 4px 0;
+}
+
+/* ===== Tool Buttons ===== */
+.tool-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 10px 12px;
+  background: #1e2030;
+  border: 1.5px solid transparent;
+  border-radius: 8px;
+  color: #c8cce0;
+  cursor: pointer;
+  transition: all 0.15s;
+  text-align: left;
+}
+
+.tool-btn:hover {
+  background: #252838;
+}
+
+.tool-btn.active {
+  background: #252838;
+  border-color: #6366f1;
+}
+
+.tool-icon {
+  font-size: 16px;
+  width: 24px;
+  text-align: center;
+}
+
+.tool-name {
+  font-size: 13px;
+  font-weight: 500;
+  flex: 1;
+}
+
+.tool-hint {
+  font-size: 10px;
+  color: #6b7089;
+}
+
+/* ===== Annotation Counts ===== */
+.annotation-counts {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.count-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: #9ca0b5;
+}
+
+.count-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.hint {
+  font-size: 11px;
+  color: #6b7089;
+}
+
+.sidebar-help {
+  margin-top: auto;
+}
+
+/* ===== Canvas ===== */
+.canvas-container {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+
+.canvas-container canvas {
+  display: block;
+}
+
+.canvas-toolbar {
+  position: absolute;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 20px;
+  padding: 8px 20px;
+  background: rgba(22, 24, 34, 0.9);
+  border: 1px solid #2a2d3a;
+  border-radius: 10px;
+  backdrop-filter: blur(8px);
+}
+
+.toolbar-info {
+  font-size: 12px;
+  color: #8b8fa3;
+}
+
+.toolbar-info strong {
+  color: #e1e4e8;
+}
+
+/* ===== Empty State ===== */
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.empty-state:hover {
+  background: rgba(99, 102, 241, 0.03);
+}
+
+.empty-icon {
+  font-size: 64px;
+  margin-bottom: 16px;
+}
+
+.empty-state h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #e1e4e8;
+  margin-bottom: 8px;
+}
+
+.empty-state p {
+  font-size: 14px;
+  color: #6b7089;
+}
+
+.empty-formats {
+  margin-top: 8px;
+  font-size: 12px !important;
+  color: #4a4d5a !important;
+}
